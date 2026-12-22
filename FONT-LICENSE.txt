@@ -1,5 +1,8 @@
 Noto Serif CJK JP (subset) — © 2017-2024 Adobe (http://www.adobe.com/).
 Copyright: 2010-2012, Google Corporation
+Noto Sans CJK JP (subset) — © 2014-2024 Adobe (http://www.adobe.com/).
+Copyright: 2010-2012, Google Corporation
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
