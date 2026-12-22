@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>BulletGold（バレットゴールド）｜ナンピンなしのゴールド専用EA｜レオ</title>
+  <meta name="description" content="ゴールドが大きく動いたあとの、短い値動きを狙うMT5用EA。ナンピンなしで、ポジションはひとつ。単利と複利、それぞれ1,306回のバックテスト結果を公開しています。note「レオのファンクラブ」でご利用いただけます。">
+  <meta name="theme-color" content="#10100f">
+  <link rel="canonical" href="https://reofx526-eng.github.io/bulletgold/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="BulletGold｜ゴールドを、ナンピンなしで。">
+  <meta property="og:description" content="平均保有は約6分。単利と複利、それぞれ1,306回のバックテストを見比べてみてください。">
+  <meta property="og:url" content="https://reofx526-eng.github.io/bulletgold/">
+  <meta property="og:image" content="https://reofx526-eng.github.io/bulletgold/bulletgold.jpg">
+  <meta property="og:image:alt" content="BulletGoldの名前を刻んだ金の延べ棒のイメージ">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="mincho.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="page.js" defer></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+ <symbol id="jump" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6 6h12v12"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M12 3c5.7 0 10 3.7 10 8.1 0 5.2-6.1 8.8-10 10.4-.7.3-1-.1-.8-.9l.3-1.7C6 18.7 2 15.4 2 11.1 2 6.6 6.5 3 12 3Z" fill="currentColor" stroke="none"/><path d="M7.5 11h.05m4.4 0h.05m4.4 0h.05" stroke="var(--dot, #098d4d)" stroke-width="2.2"/></symbol>
+ <symbol id="logo" viewBox="0 0 38 30"><path fill="currentColor" stroke="none" d="M1 29 11 1h17q12 0 7 9-1.7 3.3-6.4 4.6Q36 16 32 23q-3 6-14 6h-6l2-5h6q5 0 6-3.3Q27 17 21 17h-5l2-5h5q5 0 6-3t-4-3h-9L8 29z"/></symbol>
+ </defs>
+</svg>
+<a href="#about" class="skip">本文に進む</a>
+<header>
+ <div class="wrap head">
+  <a class="brand" href="#top" aria-label="BulletGold トップ"><svg aria-hidden="true"><use href="#logo"/></svg>BulletGold</a>
+  <nav aria-label="メインメニュー">
+   <a href="#about">EAの特徴</a><a href="#results">バックテスト</a><a href="#faq">よくある質問</a>
+  </nav>
+  <a class="nav-join" href="https://note.com/reofx/membership" target="_blank" rel="noopener noreferrer">noteで参加する <svg><use href="#jump"/></svg></a>
+ </div>
+</header>
+<main>
+ <section class="hero dark" aria-labelledby="main-title">
+  <div class="intro wrap">
+   <div class="hero-photo"><img src="bulletgold.jpg" alt="BulletGoldと刻印したゴールドのイメージ" width="1536" height="1024" fetchpriority="high"></div>
+   <div class="hero-copy">
+    <div class="eyebrow">MT5専用EA<span></span>レオのファンクラブ会員向け</div>
+    <h1 id="main-title">ゴールドを、<br><em>ナンピンなしで。</em></h1>
+    <p>一度に持つポジションは、ひとつだけ。<br>ゴールドが大きく動いたあとの、<br class="mobile">わずかな戻りを<br class="desktop">狙う短期売買EAです。</p>
+    <div class="actions">
+     <a class="btn warm" href="#results"><span class="desktop">バックテストを見る</span><span class="mobile">検証結果を見る</span><svg><use href="#arrow"/></svg></a>
+     <a class="plain" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer"><span><span class="desktop">公式</span>LINEで相談する</span><svg><use href="#jump"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="wrap summary">
+   <div class="testlabel">
+    <h2>初期資金100万円での<br class="desktop">バックテスト結果</h2>
+    <p>2025.01.01 〜 2026.12.22</p>
+   </div>
+   <div class="gain"><h3>単利<span>0.2ロット固定</span></h3><strong>+2,708,386<small>円</small></strong><p>最大ドローダウン率 <b>31%</b></p></div>
+   <div class="gain"><h3>複利<span>10万円ごとに0.02ロット</span></h3><strong>+4,181,078<small>円</small></strong><p>最大ドローダウン率 <b>39%</b></p></div>
+   <p class="summary-note">金額は期間中の総損益、下落率は有効証拠金ベースです。過去のシミュレーションであり、将来の利益を保証するものではありません。</p>
+  </div>
+ </section>
+ <section class="wrap block story" id="about">
+  <div class="story-copy">
+   <div class="eyebrow">バレットゴールドの特徴</div>
+   <h2 class="hd">「もう少し待てば、<br>戻るかも」</h2>
+   <p>そう思ってチャートを見ているうちに、含み損がどんどん大きくなる。ゴールドを取引していて、そんな経験はありませんか？</p>
+   <p>僕がこだわったのは、思惑が外れたときの手じまいです。注文と同時に損切りを入れて、相場が逆に動いても、ポジションは増やしません。</p>
+   <p>値が戻らなければ早めに決済します。逆に、勢いよく利益が乗ったときは、すぐに利確せず、もう少し伸びるかを見ます。</p>
+  </div>
+  <div class="clock-panel">
+   <div class="timepiece">
+    <svg viewBox="0 0 260 260" aria-hidden="true" class="dial"><circle cx="130" cy="130" r="127" stroke="#d8d1c2"/><g stroke="#9f927c"><path transform="rotate(0 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(6 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(12 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(18 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(24 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(30 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(36 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(42 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(48 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(54 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(60 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(66 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(72 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(78 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(84 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(90 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(96 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(102 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(108 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(114 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(120 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(126 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(132 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(138 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(144 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(150 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(156 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(162 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(168 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(174 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(180 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(186 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(192 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(198 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(204 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(210 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(216 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(222 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(228 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(234 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(240 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(246 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(252 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(258 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(264 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(270 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(276 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(282 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(288 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(294 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(300 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(306 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(312 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(318 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(324 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(330 130 130)" d="M130 10v11" stroke-width="1.55"/><path transform="rotate(336 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(342 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(348 130 130)" d="M130 10v5" stroke-width="0.6"/><path transform="rotate(354 130 130)" d="M130 10v5" stroke-width="0.6"/></g><circle cx="130" cy="130" r="99" stroke="#dbd3c2" stroke-width="1.4"/><circle cx="130" cy="130" r="99" transform="rotate(-90 130 130)" stroke="#a37b36" stroke-dasharray="376.27 622.04" stroke-width="3.5" stroke-linecap="round"/><circle cx="69.2" cy="208.1" r="5" fill="#a37b36" stroke="none"/></svg>
+    <div><p>1分未満で決済</p><strong>約<i>6</i>割</strong></div>
+   </div>
+   <h3>平均の保有時間は約6分。</h3>
+   <p>全1,306回のうち、1分未満の取引は<br>単利で790回、複利で785回でした。</p>
+   <small>今回のバックテストの約定履歴から集計</small>
+  </div>
+ </section>
+ <section id="results" class="paper">
+  <div class="wrap block">
+   <div class="eyebrow">MT5 バックテスト</div>
+   <h2 class="hd">同じ100万円から、<br class="mobile">単利と複利でどう変わる？</h2>
+   <p class="lead">最初はどちらも0.2ロット。ずっと同じロットで取引した場合と、<br class="desktop">口座残高に合わせてロットを変えた場合を、同じ期間で比べました。</p>
+   <div class="reports">
+    <article class="report fixed">
+      <h3>単利<span>0.2ロットで固定</span></h3>
+      <div class="amount"><p>最終残高</p><strong>3,708,386<small>円</small></strong></div>
+      <dl><div><dt>総損益</dt><dd>+2,708,386円</dd></div>
+      <div><dt>最大ドローダウン率</dt><dd>31%</dd></div>
+      <div><dt>取引回数</dt><dd>1,306回</dd></div>
+      <div><dt>勝率</dt><dd>43.87%</dd></div>
+      <div><dt>プロフィットファクター</dt><dd>1.26</dd></div>
+      <div><dt>1回あたりの最大損失</dt><dd>−83,687円</dd></div>
+      <div><dt>平均保有時間</dt><dd>6分01秒</dd></div></dl>
+      <a class="screenshot" href="fixed.png" data-label="単利" target="_blank" rel="noopener noreferrer" aria-label="単利のMT5の結果画像を拡大">
+       <span class="img-box"><img src="fixed.png" alt="単利のバックテスト結果と残高グラフ。総損益はプラス2,708,386円。" width="1269" height="790" loading="lazy"></span>
+       <span class="expand"><svg><use href="#zoom"/></svg>単利のテスト画像を拡大</span>
+      </a>
+    </article><article class="report compound">
+      <h3>複利<span>残高10万円ごとに0.02ロット</span></h3>
+      <div class="amount"><p>最終残高</p><strong>5,181,078<small>円</small></strong></div>
+      <dl><div><dt>総損益</dt><dd>+4,181,078円</dd></div>
+      <div><dt>最大ドローダウン率</dt><dd>39%</dd></div>
+      <div><dt>取引回数</dt><dd>1,306回</dd></div>
+      <div><dt>勝率</dt><dd>43.57%</dd></div>
+      <div><dt>プロフィットファクター</dt><dd>1.16</dd></div>
+      <div><dt>1回あたりの最大損失</dt><dd>−304,977円</dd></div>
+      <div><dt>平均保有時間</dt><dd>6分05秒</dd></div></dl>
+      <a class="screenshot" href="compound.png" data-label="複利" target="_blank" rel="noopener noreferrer" aria-label="複利のMT5の結果画像を拡大">
+       <span class="img-box"><img src="compound.png" alt="複利のバックテスト結果と残高グラフ。総損益はプラス4,181,078円。" width="1234" height="795" loading="lazy"></span>
+       <span class="expand"><svg><use href="#zoom"/></svg>複利のテスト画像を拡大</span>
+      </a>
+    </article>
+   </div>
+   <div class="test-notes"><p>検証期間は2025年1月1日〜2026年12月22日。MT5のXAUUSDp・1分足で、ヒストリー品質99%（リアルティック）。円建て、レバレッジ500倍、取引手数料・スワップはレポート上ともに0円です。メンバーシップ会費は差し引いていません。</p>
+   <p>最大ドローダウン率は、含み損益を含めた有効証拠金が直前の高値から最も大きく下がった割合です。2回のテストでは一部の約定時刻や価格が異なります。損益の差には、ロット以外の影響もあります。</p></div>
+   <div class="chart-block">
+    <div class="chart-head">
+     <h3>月ごとの口座残高</h3>
+     <div class="legend"><span>単利</span><span>複利</span></div>
+    </div>
+    <div class="plot" id="plot">
+     <svg role="img" aria-label="口座残高は2025年末に両方とも約101万円。2026年12月の最終残高は単利約371万円、複利約518万円。" viewBox="0 0 960 275" preserveAspectRatio="none"><path class="grid" d="M0 27.5h960"/><path class="grid" d="M0 82.5h960"/><path class="grid" d="M0 137.5h960"/><path class="grid" d="M0 192.5h960"/><path class="grid" d="M0 247.5h960"/><polyline class="fixed" points="0,247.500 40,246.115 80,245.095 120,245.077 160,243.243 200,239.453 240,240.784 280,238.116 320,236.523 360,237.515 400,241.738 440,242.387 480,247.036 520,219.258 560,205.064 600,141.301 640,127.531 680,122.850 720,126.543 760,125.844 800,129.374 840,103.424 880,103.339 920,100.052 960,98.539"/>
+<polyline class="compound" points="0,247.500 40,246.255 80,245.290 120,244.908 160,236.968 200,234.903 240,236.479 280,232.824 320,231.502 360,231.682 400,243.119 440,249.942 480,247.161 520,212.150 560,180.399 600,138.867 640,129.598 680,91.958 720,95.951 760,115.941 800,133.862 840,20.828 880,58.677 920,35.195 960,17.541"/>
+</svg>
+     <span class="vunit a5">500万</span><span class="vunit a4">400万</span><span class="vunit a3">300万</span><span class="vunit a2">200万</span><span class="vunit a1">100万</span>
+     <span class="axis x1">開始時</span><span class="axis x2">25年6月</span><span class="axis x3">25年12月</span><span class="axis x4">26年6月</span><span class="axis x5">26年12月</span>
+     <div class="cursor" id="cursor"><i></i><i></i></div>
+     <input type="range" id="month" aria-label="月を選んで残高を比べる" min="0" max="24" value="24" step="1">
+    </div>
+    <div class="chart-values" aria-live="polite" aria-atomic="true">
+     <div class="month-control">
+      <button type="button" aria-label="前の月" id="prev"><svg><use href="#arrow"/></svg></button><b id="mName">2026年12月</b><button type="button" aria-label="次の月" id="next" disabled><svg><use href="#arrow"/></svg></button>
+     </div>
+     <span><b>単利</b><output id="vFixed">3,708,386円</output></span><span><b>複利</b><output id="vCompound">5,181,078円</output></span>
+    </div>
+    <p class="caption">グラフや矢印で月を選ぶと、月末の残高を確認できます。2026年12月はテスト終了時点の値です。</p>
+   </div>
+   <div class="year-note"><p>最初の1年は、ほぼ横ばいでした。<br class="desktop">2025年の損益は単利で＋8,443円、複利で＋6,171円。どちらも利益の大半は2026年に出ています。</p>
+    <p>複利の振れ幅がよくわかるのが、2026年の秋です。9月は約205万円のプラス。その翌月は約69万円のマイナスでした。ロットが増えると、うまくいかなかったときの損失も大きくなります。</p></div>
+   <details class="monthly"><summary>24か月分の月別損益を見る</summary>
+    <div class="years"><table><caption>2025年<span>単位・円</span></caption><thead><tr><th scope="col">月</th><th scope="col">単利</th><th scope="col">複利</th></tr></thead><tbody><tr><th scope="row">1月</th><td>+25,182</td><td>+22,643</td></tr><tr><th scope="row">2月</th><td>+18,543</td><td>+17,537</td></tr><tr><th scope="row">3月</th><td>+327</td><td>+6,956</td></tr><tr><th scope="row">4月</th><td>+33,341</td><td>+144,347</td></tr><tr><th scope="row">5月</th><td>+68,911</td><td>+37,545</td></tr><tr><th scope="row">6月</th><td class="down">−24,186</td><td class="down">−28,638</td></tr><tr><th scope="row">7月</th><td>+48,507</td><td>+66,449</td></tr><tr><th scope="row">8月</th><td>+28,953</td><td>+24,033</td></tr><tr><th scope="row">9月</th><td class="down">−18,036</td><td class="down">−3,265</td></tr><tr><th scope="row">10月</th><td class="down">−76,771</td><td class="down">−207,944</td></tr><tr><th scope="row">11月</th><td class="down">−11,813</td><td class="down">−124,059</td></tr><tr><th scope="row">12月</th><td class="down">−84,515</td><td>+50,567</td></tr></tbody>
+ <tfoot><tr><th scope="row">合計</th><td>+8,443</td><td>+6,171</td></tr></tfoot></table><table><caption>2026年<span>単位・円</span></caption><thead><tr><th scope="col">月</th><th scope="col">単利</th><th scope="col">複利</th></tr></thead><tbody><tr><th scope="row">1月</th><td>+505,054</td><td>+636,549</td></tr><tr><th scope="row">2月</th><td>+258,074</td><td>+577,301</td></tr><tr><th scope="row">3月</th><td>+1,159,323</td><td>+755,127</td></tr><tr><th scope="row">4月</th><td>+250,361</td><td>+168,524</td></tr><tr><th scope="row">5月</th><td>+85,102</td><td>+684,373</td></tr><tr><th scope="row">6月</th><td class="down">−67,135</td><td class="down">−72,610</td></tr><tr><th scope="row">7月</th><td>+12,708</td><td class="down">−363,458</td></tr><tr><th scope="row">8月</th><td class="down">−64,181</td><td class="down">−325,839</td></tr><tr><th scope="row">9月</th><td>+471,823</td><td>+2,055,163</td></tr><tr><th scope="row">10月</th><td>+1,532</td><td class="down">−688,164</td></tr><tr><th scope="row">11月</th><td>+59,768</td><td>+426,954</td></tr><tr><th scope="row">12月</th><td>+27,514</td><td>+320,987</td></tr></tbody>
+ <tfoot><tr><th scope="row">合計</th><td>+2,699,943</td><td>+4,174,907</td></tr></tfoot></table></div>
+    <p class="caption">各月に決済した取引の損益合計です。2026年12月はテスト終了時点までを集計しています。</p>
+   </details>
+  </div>
+ </section>
+ <section class="wrap block wins">
+  <div>
+   <div class="eyebrow">単利の結果をもう少し詳しく</div>
+   <h2 class="hd">勝率は、43.87%。<br>なぜ利益が残ったのか。</h2>
+   <p>1,306回のうち、573勝733敗。実は、負けた回数のほうが多いんです。</p>
+   <p>ところが、1回あたりの金額を比べてみると、平均利益は平均損失の約1.62倍。この差があったので、トータルではプラスになりました。</p>
+  </div>
+  <figure class="bars">
+   <figcaption>1回あたりの平均損益<span>単利・0.2ロット固定</span></figcaption>
+   <div class="bar-row"><div>勝ったとき<strong>+22,699<small>円</small></strong></div><i></i></div>
+   <div class="bar-row negative"><div>負けたとき<strong>−14,049<small>円</small></strong></div><i></i></div>
+  </figure>
+ </section>
+ <section id="join" class="dark invite">
+  <div class="wrap">
+   <div class="eyebrow">ご利用方法</div>
+   <h2 class="hd">BulletGoldを<br class="mobile">使ってみたい方へ。</h2>
+   <p>noteのメンバーシップ<span class="club">「レオのファンクラブ」</span>でご利用いただけます。<br class="desktop">参加をご希望の方は、noteで会費とプランの内容をご確認ください。</p>
+   <div class="actions">
+    <a class="btn warm" href="https://note.com/reofx/membership" target="_blank" rel="noopener noreferrer">noteでメンバーシップに参加する <svg><use href="#jump"/></svg></a>
+    <a class="btn line" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer"><svg><use href="#chat"/></svg><span><span class="desktop">公式</span>LINEで相談する</span><svg><use href="#jump"/></svg></a>
+   </div>
+   <p class="message">「BulletGoldを使ってみたい」「メンバーシップに入りたい」など、<br class="desktop">公式LINEにひと言送ってください。参加前のご質問も歓迎です。</p>
+  </div>
+ </section>
+ <section class="wrap block faq" id="faq">
+  <div><div class="eyebrow">ご利用前に</div><h2 class="hd">よくある質問</h2></div>
+  <div class="answers">
+   <details><summary>100万円ないと使えませんか？</summary><p>100万円は今回のテストで使った金額です。必要な資金は、口座の取引条件やご自身で決めるロットによって変わります。実際に使う予定の資金とロットで、まずはデモ口座で試してください。</p></details>
+   <details><summary>ロットは自分で変えられますか？</summary><p>はい。配布版の初期設定は単利の0.01ロット固定です。掲載した0.2ロットは、あくまで今回のテスト用です。利益だけでなく、いくらまでの損失なら受け入れられるかも考えて、自由に調整してください。複利を選ぶこともできます。</p></details>
+   <details><summary>どの口座やチャートで使えますか？</summary><p>MT5で自動売買が使える口座をご用意ください。ゴールド（XAUUSDなど）の1分足に設置します。短期売買のため、スプレッドの広さで成績が大きく変わることがあります。1pipを0.10ドルとする場合、目安は2pips（0.20ドル）以下です。</p></details>
+   <details><summary>スマホだけでも稼働できますか？</summary><p>EAを動かすには、PCまたはVPS（仮想専用サーバー）でMT5を起動し、自動売買を許可しておく必要があります。稼働中は通信環境を維持してください。</p></details>
+   <details><summary>デモ口座でも試せますか？</summary><p>はい。メンバー向けの案内に沿って、口座用と月別の認証キーを入力してください。月別キーは更新が必要です。配布版はテスト対象日にも認証期間が適用されるため、掲載した過去の全期間をそのまま再テストすることはできません。</p></details>
+   <details><summary>入会前に聞きたいことがあります。</summary><p><a href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">レオの公式LINE</a>に「BulletGoldについて」と書いて、ご質問をお送りください。すでにメンバーの方も、使い方で迷ったらこちらからご連絡ください。</p></details>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="footrow"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>BulletGold</a>
+  <div><a href="https://note.com/reofx/membership" target="_blank" rel="noopener noreferrer">メンバーシップ <svg><use href="#jump"/></svg></a><a href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">公式LINE <svg><use href="#jump"/></svg></a></div></div>
+  <p>掲載した成績は過去の価格データを使ったバックテストの結果です。実際の運用ではスプレッド、手数料、約定の遅れや価格差などによって結果が変わります。相場の急変時には、指定した価格で損切りできず、預けた証拠金を上回る損失が生じる場合があります。必ず事前にバックテストやデモ口座で検証し、ご自身の判断でご利用ください。</p>
+  <small>© レオ　BulletGold</small>
+ </div>
+</footer>
+<div class="float" aria-label="参加・お問い合わせ">
+ <a href="https://note.com/reofx/membership" target="_blank" rel="noopener noreferrer">noteで参加する <svg><use href="#jump"/></svg></a>
+ <a href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">公式LINEで相談 <svg><use href="#jump"/></svg></a>
+</div>
+<dialog id="viewer" aria-labelledby="viewer-title">
+ <div class="toolbar">
+  <h2 id="viewer-title">MT5のテスト結果</h2>
+  <button type="button" id="scale" aria-label="画像を拡大する"><svg><use href="#zoom"/></svg><span>拡大</span></button>
+  <a id="original" target="_blank" rel="noopener noreferrer" href="fixed.png">原寸で開く<svg><use href="#jump"/></svg></a>
+  <button type="button" id="close" aria-label="閉じる" autofocus>×</button>
+ </div>
+ <div class="lens" tabindex="0"><img id="evidence" alt="MT5のテスト結果"></div>
+</dialog>
+</body>
+</html>
