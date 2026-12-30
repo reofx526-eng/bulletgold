@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>BulletGold（バレットゴールド）｜ナンピンなしのゴールド専用EA｜レオ</title>
-  <meta name="description" content="ゴールドが大きく動いたあとの、短い値動きを狙うMT5用EA。ナンピンなしで、ポジションはひとつ。単利と複利、それぞれ1,306回のバックテスト結果を公開しています。note「レオのファンクラブ」でご利用いただけます。">
+  <title>BulletGold 2.00｜ゴールドを5つのロジックで取引するMT5用EA</title>
+  <meta name="description" content="押し目買い、急変後の反転、値幅拡大。5つのロジックが1つの保有枠を共有するゴールド専用EA。2022年からの実ティック検証と年別・月別成績を公開。">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://reofx526-eng.github.io/bulletgold/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="BulletGold｜ゴールドを、ナンピンなしで。">
-  <meta property="og:description" content="平均保有は約6分。単利と複利、それぞれ1,306回のバックテストを見比べてみてください。">
+  <meta property="og:title" content="BulletGold 2.00｜5つのロジック、保有はひとつ。">
+  <meta property="og:description" content="押し目買い、急変後の反転、値幅拡大。5つのロジックが1つの保有枠を共有するゴールド専用EA。2022年からの実ティック検証と年別・月別成績を公開。">
   <meta property="og:url" content="https://reofx526-eng.github.io/bulletgold/">
   <meta property="og:image" content="https://reofx526-eng.github.io/bulletgold/bulletgold.jpg?v=type1">
   <meta property="og:image:alt" content="白地に青い文字のBulletGoldロゴ">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="mark.svg?v=type1" type="image/svg+xml">
   <link rel="preload" href="gothic.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=type1">
-  <script src="page.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=200">
+  <script src="page.js?v=200" defer></script>
 </head>
 <body id="top">
 <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -44,7 +44,7 @@
 <a href="#about" class="skip">本文に進む</a>
 <header>
  <div class="wrap head">
-  <div class="eyebrow"><b>MT5専用EA</b><span></span>レオのファンクラブ会員向け</div>
+  <div class="eyebrow"><b>MT5専用EA　v2.00</b><span></span>レオのファンクラブ会員向け</div>
   <nav aria-label="メインメニュー">
    <a href="#about">EAの特徴</a><a href="#results">バックテスト</a><a href="#faq">よくある質問</a>
   </nav>
@@ -56,8 +56,8 @@
   <div class="intro wrap">
    <a class="brand" href="#top" aria-label="BulletGold トップ"><svg viewBox="0 0 830 126" aria-hidden="true"><use href="#logo"/></svg><span class="sr">BulletGold</span></a>
    <div class="hero-copy">
-    <h1 id="main-title">ゴールドを、<br><em>ナンピンなしで<span>。</span></em></h1>
-    <div class="intro-side"><p>一度に持つポジションは、ひとつだけ。<br>ゴールドが大きく動いたあとの、<br class="mobile">わずかな戻りを<br class="desktop">狙う短期売買EAです。</p>
+    <h1 id="main-title">5つのロジック。<br><em>保有はひとつ<span>。</span></em></h1>
+    <div class="intro-side"><p>上昇中の押し目を買う。急騰後の反落を狙う。<br class="desktop">ゴールドの異なる値動きを、1つのEAで。<br>ナンピンをせず、新規注文に損切りを付けます。</p>
     <div class="actions">
      <a class="btn warm" href="#results"><span class="desktop">バックテストを見る</span><span class="mobile">検証結果を見る</span><svg><use href="#arrow"/></svg></a>
      <a class="plain" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer"><span><span class="desktop">公式</span>LINEで相談する</span><svg><use href="#jump"/></svg></a>
@@ -65,117 +65,56 @@
    </div>
   </div>
   <div class="score"><div class="wrap summary">
-   <div class="testlabel">
-    <h2>初期資金100万円での<br class="desktop">バックテスト結果</h2>
-    <p>2025.01.01 〜 2026.12.22</p>
-   </div>
-   <div class="gain"><h3>単利<span>0.2ロット固定</span></h3><strong><span>+</span>2,708,386<small>円</small></strong><p>最大ドローダウン率 <b>31%</b></p></div>
-   <div class="gain"><h3>複利<span>10万円ごとに0.02ロット</span></h3><strong><span>+</span>4,181,078<small>円</small></strong><p>最大ドローダウン率 <b>39%</b></p></div>
-   <p class="summary-note">金額は期間中の総損益、下落率は有効証拠金ベースです。過去のシミュレーションであり、将来の利益を保証するものではありません。</p>
+   <div class="testlabel"><h2>初期資金100万円での<br class="desktop">実ティック検証</h2><p>2022.01.01 〜 2026.12.29</p></div>
+   <div class="gain"><h3>単利<span>0.10ロット固定</span></h3><strong><span>+</span>2,983,974<small>円</small></strong><p>最大ドローダウン率 <b>9.90%</b></p></div>
+   <div class="gain"><h3>複利<span>10万円ごとに0.01ロット</span></h3><strong><span>+</span>14,941,136<small>円</small></strong><p>最大ドローダウン率 <b>16.49%</b></p></div>
+   <p class="summary-note">金額は5ロジック統合後のシミュレーション純損益です。2022年と2023年は両条件とも赤字で、利益は2026年に集中しました。配布時の初期設定は固定0.01ロットです。実運用の成績や将来の利益を示すものではありません。</p>
   </div></div>
  </section>
  <section class="wrap block story" id="about">
-  <div class="story-copy">
-   <div class="eyebrow">バレットゴールドの特徴</div>
-   <h2 class="hd">「もう少し待てば、<br>戻るかも」</h2>
-   <p>そう思ってチャートを見ているうちに、含み損がどんどん大きくなる。ゴールドを取引していて、そんな経験はありませんか？</p>
-   <p>僕がこだわったのは、思惑が外れたときの手じまいです。注文と同時に損切りを入れて、相場が逆に動いても、ポジションは増やしません。</p>
-   <p>値が戻らなければ早めに決済します。逆に、勢いよく利益が乗ったときは、すぐに利確せず、もう少し伸びるかを見ます。</p>
-  </div>
-  <div class="clock-panel">
-   <div class="timepiece">
-    <div><p>1分未満で決済</p><strong>約<i>6</i>割</strong></div>
-    <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-   </div>
-   <h3>平均の保有時間は約6分。</h3>
-   <p>全1,306回のうち、1分未満の取引は<br>単利で790回、複利で785回でした。</p>
-   <small>今回のバックテストの約定履歴から集計</small>
+  <div class="story-copy"><div class="eyebrow">BulletGold　/　Version 2.00</div>
+   <h2 class="hd">同じ急落でも、<br>その前はどう動いた？</h2>
+   <p>上昇が続いた直後の下げなら、押し目を買う候補です。一方で、短い時間に何度も急落する場面では、値動きの速さや取引コストも見て、反転を狙うか見送るかを決めます。</p>
+   <p>新しいBulletGoldには、従来の急変後の戻りを狙う手法も残しました。5つが同時に売買することはありません。保有中はその建玉の決済を優先し、逆行しても買い増し・売り増しをしません。</p></div>
+  <div class="clock-panel"><div class="timepiece"><div><p>単利の全2,784取引のうち</p><strong><i>50.3</i>%</strong></div></div>
+   <h3>1,401件が1分未満で決済。</h3><p>全取引の平均保有時間は3分43秒。<br>どのロジックで入ったかで、出口も変わります。</p><small>固定0.10ロットの検証で約定から決済までを集計</small>
   </div>
  </section>
- <section id="results" class="paper">
-  <div class="wrap block">
-   <div class="eyebrow">MT5 バックテスト</div>
-   <h2 class="hd">同じ100万円から、<br class="mobile">単利と複利でどう変わる？</h2>
-   <p class="lead">最初はどちらも0.2ロット。ずっと同じロットで取引した場合と、<br class="desktop">口座残高に合わせてロットを変えた場合を、同じ期間で比べました。</p>
-   <div class="reports">
-    <article class="report fixed">
-      <h3>単利<span>0.2ロットで固定</span></h3>
-      <div class="amount"><p>最終残高</p><strong>3,708,386<small>円</small></strong></div>
-      <dl><div><dt>総損益</dt><dd>+2,708,386円</dd></div>
-      <div><dt>最大ドローダウン率</dt><dd>31%</dd></div>
-      <div><dt>取引回数</dt><dd>1,306回</dd></div>
-      <div><dt>勝率</dt><dd>43.87%</dd></div>
-      <div><dt>プロフィットファクター</dt><dd>1.26</dd></div>
-      <div><dt>1回あたりの最大損失</dt><dd>−83,687円</dd></div>
-      <div><dt>平均保有時間</dt><dd>6分01秒</dd></div></dl>
-      <a class="screenshot" href="fixed.png" data-label="単利" target="_blank" rel="noopener noreferrer" aria-label="単利のMT5の結果画像を拡大">
-       <span class="img-box"><img src="fixed.png" alt="単利のバックテスト結果と残高グラフ。総損益はプラス2,708,386円。" width="1269" height="790" loading="lazy"></span>
-       <span class="expand"><svg><use href="#zoom"/></svg>単利のテスト画像を拡大</span>
-      </a>
-    </article><article class="report compound">
-      <h3>複利<span>残高10万円ごとに0.02ロット</span></h3>
-      <div class="amount"><p>最終残高</p><strong>5,181,078<small>円</small></strong></div>
-      <dl><div><dt>総損益</dt><dd>+4,181,078円</dd></div>
-      <div><dt>最大ドローダウン率</dt><dd>39%</dd></div>
-      <div><dt>取引回数</dt><dd>1,306回</dd></div>
-      <div><dt>勝率</dt><dd>43.57%</dd></div>
-      <div><dt>プロフィットファクター</dt><dd>1.16</dd></div>
-      <div><dt>1回あたりの最大損失</dt><dd>−304,977円</dd></div>
-      <div><dt>平均保有時間</dt><dd>6分05秒</dd></div></dl>
-      <a class="screenshot" href="compound.png" data-label="複利" target="_blank" rel="noopener noreferrer" aria-label="複利のMT5の結果画像を拡大">
-       <span class="img-box"><img src="compound.png" alt="複利のバックテスト結果と残高グラフ。総損益はプラス4,181,078円。" width="1234" height="795" loading="lazy"></span>
-       <span class="expand"><svg><use href="#zoom"/></svg>複利のテスト画像を拡大</span>
-      </a>
-    </article>
-   </div>
-   <div class="test-notes"><p>検証期間は2025年1月1日〜2026年12月22日。MT5のXAUUSDp・1分足で、ヒストリー品質99%（リアルティック）。円建て、レバレッジ500倍、取引手数料・スワップはレポート上ともに0円です。メンバーシップ会費は差し引いていません。</p>
-   <p>最大ドローダウン率は、含み損益を含めた有効証拠金が直前の高値から最も大きく下がった割合です。2回のテストでは一部の約定時刻や価格が異なります。損益の差には、ロット以外の影響もあります。</p></div>
-   <div class="chart-block">
+ <section class="wrap strats" aria-labelledby="strategy"><div class="eyebrow">5 STRATEGIES</div>
+ <h2 id="strategy" class="hd">何を狙い、いつ手じまうか。</h2><article><b>01</b><h3>上昇中の押し目買い<small>保有期限 10分</small></h3><p>上昇が続いた後の急な下げで買いを検討します。30秒で反発が十分でなければ手じまい、伸びた場合は保有を延長します。</p><aside>122件<br><strong>+265,213円</strong></aside></article><article><b>02</b><h3>15秒の急変に逆張り<small>保有期限 5分</small></h3><p>直前の流れと同じ向きに急伸した場面で、反対方向を狙います。含み益が一定幅に達した後は、そこからの戻り幅で手じまいます。</p><aside>912件<br><strong>+403,086円</strong></aside></article><article><b>03</b><h3>連続した急変の反転<small>保有期限 3分</small></h3><p>2秒から60秒の内部足で連続した動きを検出。値動きの強さや頻度、取引コストを月別モデルで選別します。目標幅か期限で決済します。</p><aside>445件<br><strong>+504,403円</strong></aside></article><article><b>04</b><h3>活発な時間帯の値幅拡大<small>保有期限 3分</small></h3><p>UTC12時から17時前に、高安差が拡大して終値が高値側なら買い、安値側なら売りを検討。月別モデルを通った候補を目標幅か期限まで管理します。</p><aside>93件<br><strong>+78,604円</strong></aside></article><article><b>05</b><h3>従来のBulletGold<small>保有期限 15分</small></h3><p>毎分10秒を起点にした1分足で急騰・急落を捉え、反転を狙います。30秒までの戻りを確認し、条件を満たせば保有を延長します。</p><aside>1,212件<br><strong>+1,732,668円</strong></aside></article><p class="note2">件数・純損益は固定0.10ロットで実際に各ロジックに割り当てられた取引です。同時候補は番号の小さい順に判定し、決済後は10秒待機します。すべてに初期損切りがあります。決済時刻は気配の到着や執行により遅れる場合があります。</p>
+ <div class="execs"><div><small>対象と設置先</small><b>MT5・XAUUSD 1分足</b></div><div><small>新規スプレッド上限</small><b>5.5 pips</b></div><div><small>許容スリッページ</small><b>3.0 pips</b></div><div><small>同時保有</small><b>全体で1ポジション</b></div></div>
+ <p class="note2">本EAの1 pipは金価格の0.10ドル。新規上限は0.55ドル、許容価格差は0.30ドルです。決済は新規のスプレッド上限で止めません。実際の約定差は業者の執行方式や急変により指定幅を超える場合があります。</p></section>
+ <section id="results" class="paper"><div class="wrap block"><div class="eyebrow">実ティックによるバックテスト</div>
+ <h2 class="hd">同じ100万円から、<br class="mobile">単利と複利でどう変わる？</h2>
+ <p class="lead">最初はどちらも0.10ロット。単利では最後まで同じ数量で、複利では残高10万円ごとに0.01ロットずつ増減させました。検証中に複利の1取引で生じた最大損失は46万3,227円です。</p>
+ <div class="reports"><article class="report fixed"><h3>単利<span>0.10ロット固定</span></h3>
+ <div class="amount"><p>最終残高</p><strong>3,983,974<small>円</small></strong></div>
+ <dl><div><dt>純損益</dt><dd>+2,983,974円</dd></div><div><dt>最大ドローダウン率</dt><dd>9.90%</dd></div><div><dt>取引回数</dt><dd>2,784回</dd></div><div><dt>勝率</dt><dd>54.13%</dd></div><div><dt>プロフィットファクター</dt><dd>1.387</dd></div><div><dt>1回あたりの平均損益</dt><dd>+1,071.83円</dd></div><div><dt>1回あたりの最大損失</dt><dd>−33,784円</dd></div><div><dt>最大注文量</dt><dd>0.10ロット</dd></div></dl><a class="screenshot" href="fixed.png?v=200" data-label="単利" target="_blank" rel="noopener noreferrer"><span class="img-box"><img loading="lazy" width="1740" height="1065" src="fixed.png?v=200" alt="単利の決済残高と日ごとの最大ドローダウン"></span><span class="expand"><svg><use href="#zoom"/></svg>単利の残高・下落率を拡大</span></a></article><article class="report compound"><h3>複利<span>残高10万円ごとに0.01ロット</span></h3>
+ <div class="amount"><p>最終残高</p><strong>15,941,136<small>円</small></strong></div>
+ <dl><div><dt>純損益</dt><dd>+14,941,136円</dd></div><div><dt>最大ドローダウン率</dt><dd>16.49%</dd></div><div><dt>取引回数</dt><dd>2,784回</dd></div><div><dt>勝率</dt><dd>54.13%</dd></div><div><dt>プロフィットファクター</dt><dd>1.451</dd></div><div><dt>1回あたりの平均損益</dt><dd>+5,366.79円</dd></div><div><dt>1回あたりの最大損失</dt><dd>−463,227円</dd></div><div><dt>最大注文量</dt><dd>1.59ロット</dd></div></dl><a class="screenshot" href="compound.png?v=200" data-label="複利" target="_blank" rel="noopener noreferrer"><span class="img-box"><img loading="lazy" width="1740" height="1065" src="compound.png?v=200" alt="複利の決済残高と日ごとの最大ドローダウン"></span><span class="expand"><svg><use href="#zoom"/></svg>複利の残高・下落率を拡大</span></a></article></div>
+ <div class="test-notes"><p>2022年1月1日～2026年12月29日（UTC）。<a href="https://www.exness.com/tick-history/" target="_blank" rel="noopener noreferrer">Exnessの実ティック</a>を使い、統合版の売買・決済処理を模擬端末で再生しました。MT5純正テスターのレポートや実口座の履歴とは異なります。月別モデルは開発済みのものを使用し、新版の独立したフォワード成績は未確認です。</p>
+ <p>XAUUSDのBid・Ask、同時点までのUSDJPYで円換算。1ロット100オンス、レバレッジ500倍、最小・刻み0.01、上限10ロット、全ロジック等倍。各要求を100ミリ秒後以降の最初の気配で約定し、保護用SLは到達時の気配を使用。別途手数料・日越し費用は0円と仮定し、UTC日越しは0件。最大DDは含み損益込みの有効証拠金のピークからの下落率です。</p></div><div class="chart-block">
     <div class="chart-head">
      <h3>月ごとの口座残高</h3>
      <div class="legend"><span>単利</span><span>複利</span></div>
     </div>
     <div class="plot" id="plot">
-     <svg role="img" aria-label="口座残高は2025年末に両方とも約101万円。2026年12月の最終残高は単利約371万円、複利約518万円。" viewBox="0 0 960 275" preserveAspectRatio="none"><path class="grid" d="M0 27.5h960"/><path class="grid" d="M0 82.5h960"/><path class="grid" d="M0 137.5h960"/><path class="grid" d="M0 192.5h960"/><path class="grid" d="M0 247.5h960"/><polyline class="fixed" points="0,247.500 40,246.115 80,245.095 120,245.077 160,243.243 200,239.453 240,240.784 280,238.116 320,236.523 360,237.515 400,241.738 440,242.387 480,247.036 520,219.258 560,205.064 600,141.301 640,127.531 680,122.850 720,126.543 760,125.844 800,129.374 840,103.424 880,103.339 920,100.052 960,98.539"/>
-<polyline class="compound" points="0,247.500 40,246.255 80,245.290 120,244.908 160,236.968 200,234.903 240,236.479 280,232.824 320,231.502 360,231.682 400,243.119 440,249.942 480,247.161 520,212.150 560,180.399 600,138.867 640,129.598 680,91.958 720,95.951 760,115.941 800,133.862 840,20.828 880,58.677 920,35.195 960,17.541"/>
-</svg>
-     <span class="vunit a5">500万</span><span class="vunit a4">400万</span><span class="vunit a3">300万</span><span class="vunit a2">200万</span><span class="vunit a1">100万</span>
-     <span class="axis x1">開始時</span><span class="axis x2">25年6月</span><span class="axis x3">25年12月</span><span class="axis x4">26年6月</span><span class="axis x5">26年12月</span>
-     <div class="cursor" id="cursor"><i></i><i></i></div>
-     <input type="range" id="month" aria-label="月を選んで残高を比べる" min="0" max="24" value="24" step="1">
+<svg role="img" aria-label="単利と複利の月末残高。どちらも2026年に増加が集中しました。" viewBox="0 0 960 275" preserveAspectRatio="none"><path class="grid" d="M0 275.0H960"/><path class="grid" d="M0 213.88888888888889H960"/><path class="grid" d="M0 152.77777777777777H960"/><path class="grid" d="M0 91.66666666666667H960"/><path class="grid" d="M0 30.555555555555568H960"/><polyline class="fixed" points="0,259.722 16,259.670 32,259.873 48,259.682 64,259.737 80,259.650 96,260.037 112,260.242 128,260.275 144,260.205 160,260.163 176,260.436 192,260.447 208,260.235 224,260.157 240,260.068 256,260.202 272,260.138 288,260.121 304,260.182 320,260.213 336,260.193 352,260.303 368,260.450 384,260.674 400,260.890 416,260.966 432,259.907 448,260.069 464,259.683 480,259.618 496,259.495 512,259.281 528,258.881 544,258.598 560,258.707 576,258.868 592,258.779 608,258.733 624,258.544 640,255.791 656,253.617 672,253.763 688,253.658 704,253.912 720,253.230 736,252.713 752,253.336 768,253.386 784,250.848 800,241.942 816,232.215 832,230.186 848,229.685 864,229.998 880,227.576 896,223.738 912,220.704 928,218.979 944,216.867 960,214.134"/><polyline class="compound" points="0,259.722 16,259.679 32,259.868 48,259.692 64,259.750 80,259.670 96,260.026 112,260.210 128,260.239 144,260.176 160,260.138 176,260.384 192,260.394 208,260.203 224,260.133 240,260.053 256,260.174 272,260.116 288,260.101 304,260.156 320,260.184 336,260.166 352,260.265 368,260.396 384,260.598 400,260.793 416,260.861 432,259.908 448,260.054 464,259.708 480,259.654 496,259.532 512,259.317 528,258.917 544,258.634 560,258.743 576,258.904 592,258.815 608,258.769 624,258.580 640,255.601 656,252.778 672,252.982 688,252.835 704,253.191 720,252.236 736,251.672 752,252.575 768,252.651 784,249.265 800,231.145 816,195.472 832,184.904 848,182.549 864,185.197 880,170.527 896,141.587 912,114.342 928,95.572 944,70.054 960,31.455"/></svg><span class="vunit" style="top:100.000%">0万</span><span class="vunit" style="top:77.778%">400万</span><span class="vunit" style="top:55.556%">800万</span><span class="vunit" style="top:33.333%">1200万</span><span class="vunit" style="top:11.111%">1600万</span><span class="axis x1">開始時</span><span class="axis x2">23年3月</span><span class="axis x3">24年6月</span><span class="axis x4">25年9月</span><span class="axis x5">26年12月</span><div class="cursor" id="cursor"><i></i><i></i></div>
+     <input type="range" id="month" aria-label="月を選んで残高を比べる" min="0" max="60" value="60" step="1">
     </div>
     <div class="chart-values" aria-live="polite" aria-atomic="true">
      <div class="month-control">
       <button type="button" aria-label="前の月" id="prev"><svg><use href="#arrow"/></svg></button><b id="mName">2026年12月</b><button type="button" aria-label="次の月" id="next" disabled><svg><use href="#arrow"/></svg></button>
      </div>
-     <span><b>単利</b><output id="vFixed">3,708,386円</output></span><span><b>複利</b><output id="vCompound">5,181,078円</output></span>
+     <span><b>単利</b><output id="vFixed">3,983,974円</output></span><span><b>複利</b><output id="vCompound">15,941,136円</output></span>
     </div>
     <p class="caption">グラフや矢印で月を選ぶと、月末の残高を確認できます。2026年12月はテスト終了時点の値です。</p>
    </div>
-   <div class="year-note"><p>最初の1年は、ほぼ横ばいでした。<br class="desktop">2025年の損益は単利で＋8,443円、複利で＋6,171円。どちらも利益の大半は2026年に出ています。</p>
-    <p>複利の振れ幅がよくわかるのが、2026年の秋です。9月は約205万円のプラス。その翌月は約69万円のマイナスでした。ロットが増えると、うまくいかなかったときの損失も大きくなります。</p></div>
-   <details class="monthly"><summary>24か月分の月別損益を見る</summary>
-    <div class="years"><table><caption>2025年<span>単位・円</span></caption><thead><tr><th scope="col">月</th><th scope="col">単利</th><th scope="col">複利</th></tr></thead><tbody><tr><th scope="row">1月</th><td>+25,182</td><td>+22,643</td></tr><tr><th scope="row">2月</th><td>+18,543</td><td>+17,537</td></tr><tr><th scope="row">3月</th><td>+327</td><td>+6,956</td></tr><tr><th scope="row">4月</th><td>+33,341</td><td>+144,347</td></tr><tr><th scope="row">5月</th><td>+68,911</td><td>+37,545</td></tr><tr><th scope="row">6月</th><td class="down">−24,186</td><td class="down">−28,638</td></tr><tr><th scope="row">7月</th><td>+48,507</td><td>+66,449</td></tr><tr><th scope="row">8月</th><td>+28,953</td><td>+24,033</td></tr><tr><th scope="row">9月</th><td class="down">−18,036</td><td class="down">−3,265</td></tr><tr><th scope="row">10月</th><td class="down">−76,771</td><td class="down">−207,944</td></tr><tr><th scope="row">11月</th><td class="down">−11,813</td><td class="down">−124,059</td></tr><tr><th scope="row">12月</th><td class="down">−84,515</td><td>+50,567</td></tr></tbody>
- <tfoot><tr><th scope="row">合計</th><td>+8,443</td><td>+6,171</td></tr></tfoot></table><table><caption>2026年<span>単位・円</span></caption><thead><tr><th scope="col">月</th><th scope="col">単利</th><th scope="col">複利</th></tr></thead><tbody><tr><th scope="row">1月</th><td>+505,054</td><td>+636,549</td></tr><tr><th scope="row">2月</th><td>+258,074</td><td>+577,301</td></tr><tr><th scope="row">3月</th><td>+1,159,323</td><td>+755,127</td></tr><tr><th scope="row">4月</th><td>+250,361</td><td>+168,524</td></tr><tr><th scope="row">5月</th><td>+85,102</td><td>+684,373</td></tr><tr><th scope="row">6月</th><td class="down">−67,135</td><td class="down">−72,610</td></tr><tr><th scope="row">7月</th><td>+12,708</td><td class="down">−363,458</td></tr><tr><th scope="row">8月</th><td class="down">−64,181</td><td class="down">−325,839</td></tr><tr><th scope="row">9月</th><td>+471,823</td><td>+2,055,163</td></tr><tr><th scope="row">10月</th><td>+1,532</td><td class="down">−688,164</td></tr><tr><th scope="row">11月</th><td>+59,768</td><td>+426,954</td></tr><tr><th scope="row">12月</th><td>+27,514</td><td>+320,987</td></tr></tbody>
- <tfoot><tr><th scope="row">合計</th><td>+2,699,943</td><td>+4,174,907</td></tr></tfoot></table></div>
-    <p class="caption">各月に決済した取引の損益合計です。2026年12月はテスト終了時点までを集計しています。</p>
-   </details>
-  </div>
- </section>
- <section class="wrap block wins">
-  <div>
-   <div class="eyebrow">単利の結果をもう少し詳しく</div>
-   <h2 class="hd">勝率は、43.87%。<br>なぜ利益が残ったのか。</h2>
-   <p>1,306回のうち、573勝733敗。実は、負けた回数のほうが多いんです。</p>
-   <p>ところが、1回あたりの金額を比べてみると、平均利益は平均損失の約1.62倍。この差があったので、トータルではプラスになりました。</p>
-  </div>
-  <figure class="bars">
-   <figcaption>1回あたりの平均損益<span>単利・0.2ロット固定</span></figcaption>
-   <div class="bar-row"><div>勝ったとき<strong><span>+</span>22,699<small>円</small></strong></div><i></i></div>
-   <div class="bar-row negative"><div>負けたとき<strong>−14,049<small>円</small></strong></div><i></i></div>
-  </figure>
- </section>
- <section id="join" class="invite">
+<h3 class="subhd">利益の約86%が、2026年に集中。</h3><p class="lead">固定0.10ロットでは、最初の2年間に合計62,291円の損失が出ています。単利の通期純利益2,983,974円のうち2,569,229円は2026年分です。</p><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">年</th><th scope="col">件数</th><th scope="col">単利の純損益</th><th scope="col">単利の年内DD</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">2022</th><td>111</td><td class="down">−47,437円</td><td>6.88%</td><td class="down">−43,977円</td></tr><tr><th scope="row">2023</th><td>56</td><td class="down">−14,854円</td><td>5.01%</td><td class="down">−13,365円</td></tr><tr><th scope="row">2024</th><td>130</td><td>+118,213円</td><td>3.65%</td><td>+110,889円</td></tr><tr><th scope="row">2025</th><td>680</td><td>+358,823円</td><td>7.75%</td><td>+409,280円</td></tr><tr><th scope="row">2026</th><td>1,807</td><td>+2,569,229円</td><td>8.62%</td><td>+14,478,309円</td></tr></tbody></table></div><p class="note2">年内DDは各年の開始残高から計算します。通期DDには年をまたぐ下落も含みます。2026年は12月29日までです。</p><details class="monthly"><summary>60か月分の月別損益を見る</summary><h3>2022年</h3><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">月</th><th scope="col">取引件数</th><th scope="col">単利の純損益</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">1月</th><td>2</td><td>+3,419円</td><td>+2,808円</td></tr><tr><th scope="row">2月</th><td>16</td><td class="down">−13,315円</td><td class="down">−12,343円</td></tr><tr><th scope="row">3月</th><td>29</td><td>+12,543円</td><td>+11,482円</td></tr><tr><th scope="row">4月</th><td>6</td><td class="down">−3,611円</td><td class="down">−3,735円</td></tr><tr><th scope="row">5月</th><td>2</td><td>+5,704円</td><td>+5,218円</td></tr><tr><th scope="row">6月</th><td>12</td><td class="down">−25,376円</td><td class="down">−23,284円</td></tr><tr><th scope="row">7月</th><td>9</td><td class="down">−13,390円</td><td class="down">−12,052円</td></tr><tr><th scope="row">8月</th><td>5</td><td class="down">−2,142円</td><td class="down">−1,928円</td></tr><tr><th scope="row">9月</th><td>8</td><td>+4,572円</td><td>+4,113円</td></tr><tr><th scope="row">10月</th><td>5</td><td>+2,766円</td><td>+2,490円</td></tr><tr><th scope="row">11月</th><td>11</td><td class="down">−17,888円</td><td class="down">−16,097円</td></tr><tr><th scope="row">12月</th><td>6</td><td class="down">−719円</td><td class="down">−649円</td></tr></tbody></table></div><h3>2023年</h3><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">月</th><th scope="col">取引件数</th><th scope="col">単利の純損益</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">1月</th><td>1</td><td>+13,867円</td><td>+12,480円</td></tr><tr><th scope="row">2月</th><td>4</td><td>+5,089円</td><td>+4,580円</td></tr><tr><th scope="row">3月</th><td>9</td><td>+5,846円</td><td>+5,262円</td></tr><tr><th scope="row">4月</th><td>10</td><td class="down">−8,784円</td><td class="down">−7,904円</td></tr><tr><th scope="row">5月</th><td>11</td><td>+4,190円</td><td>+3,771円</td></tr><tr><th scope="row">6月</th><td>2</td><td>+1,118円</td><td>+1,007円</td></tr><tr><th scope="row">7月</th><td>2</td><td class="down">−3,987円</td><td class="down">−3,589円</td></tr><tr><th scope="row">8月</th><td>1</td><td class="down">−2,031円</td><td class="down">−1,828円</td></tr><tr><th scope="row">9月</th><td>1</td><td>+1,295円</td><td>+1,165円</td></tr><tr><th scope="row">10月</th><td>2</td><td class="down">−7,179円</td><td class="down">−6,462円</td></tr><tr><th scope="row">11月</th><td>6</td><td class="down">−9,599円</td><td class="down">−8,637円</td></tr><tr><th scope="row">12月</th><td>7</td><td class="down">−14,679円</td><td class="down">−13,210円</td></tr></tbody></table></div><h3>2024年</h3><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">月</th><th scope="col">取引件数</th><th scope="col">単利の純損益</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">1月</th><td>7</td><td class="down">−14,155円</td><td class="down">−12,741円</td></tr><tr><th scope="row">2月</th><td>5</td><td class="down">−4,977円</td><td class="down">−4,480円</td></tr><tr><th scope="row">3月</th><td>7</td><td>+69,327円</td><td>+62,394円</td></tr><tr><th scope="row">4月</th><td>21</td><td class="down">−10,570円</td><td class="down">−9,515円</td></tr><tr><th scope="row">5月</th><td>15</td><td>+25,232円</td><td>+22,590円</td></tr><tr><th scope="row">6月</th><td>12</td><td>+4,265円</td><td>+3,550円</td></tr><tr><th scope="row">7月</th><td>7</td><td>+8,012円</td><td>+8,012円</td></tr><tr><th scope="row">8月</th><td>14</td><td>+14,060円</td><td>+14,060円</td></tr><tr><th scope="row">9月</th><td>12</td><td>+26,153円</td><td>+26,153円</td></tr><tr><th scope="row">10月</th><td>11</td><td>+18,551円</td><td>+18,551円</td></tr><tr><th scope="row">11月</th><td>14</td><td class="down">−7,159円</td><td class="down">−7,159円</td></tr><tr><th scope="row">12月</th><td>5</td><td class="down">−10,526円</td><td class="down">−10,526円</td></tr></tbody></table></div><h3>2025年</h3><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">月</th><th scope="col">取引件数</th><th scope="col">単利の純損益</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">1月</th><td>15</td><td>+5,839円</td><td>+5,839円</td></tr><tr><th scope="row">2月</th><td>20</td><td>+3,006円</td><td>+3,006円</td></tr><tr><th scope="row">3月</th><td>8</td><td>+12,365円</td><td>+12,365円</td></tr><tr><th scope="row">4月</th><td>83</td><td>+180,159円</td><td>+195,000円</td></tr><tr><th scope="row">5月</th><td>57</td><td>+142,293円</td><td>+184,778円</td></tr><tr><th scope="row">6月</th><td>20</td><td class="down">−9,529円</td><td class="down">−13,337円</td></tr><tr><th scope="row">7月</th><td>13</td><td>+6,850円</td><td>+9,592円</td></tr><tr><th scope="row">8月</th><td>21</td><td class="down">−16,617円</td><td class="down">−23,266円</td></tr><tr><th scope="row">9月</th><td>26</td><td>+44,626円</td><td>+62,474円</td></tr><tr><th scope="row">10月</th><td>188</td><td>+33,884円</td><td>+36,925円</td></tr><tr><th scope="row">11月</th><td>102</td><td class="down">−40,803円</td><td class="down">−59,129円</td></tr><tr><th scope="row">12月</th><td>127</td><td class="down">−3,250円</td><td class="down">−4,967円</td></tr></tbody></table></div><h3>2026年</h3><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">月</th><th scope="col">取引件数</th><th scope="col">単利の純損益</th><th scope="col">複利の純損益</th></tr></thead><tbody><tr><th scope="row">1月</th><td>184</td><td>+166,135円</td><td>+221,663円</td></tr><tr><th scope="row">2月</th><td>275</td><td>+582,909円</td><td>+1,186,036円</td></tr><tr><th scope="row">3月</th><td>279</td><td>+636,698円</td><td>+2,334,953円</td></tr><tr><th scope="row">4月</th><td>160</td><td>+132,814円</td><td>+691,725円</td></tr><tr><th scope="row">5月</th><td>150</td><td>+32,755円</td><td>+154,165円</td></tr><tr><th scope="row">6月</th><td>145</td><td class="down">−20,467円</td><td class="down">−173,358円</td></tr><tr><th scope="row">7月</th><td>112</td><td>+158,519円</td><td>+960,199円</td></tr><tr><th scope="row">8月</th><td>119</td><td>+251,216円</td><td>+1,894,288円</td></tr><tr><th scope="row">9月</th><td>101</td><td>+198,621円</td><td>+1,783,303円</td></tr><tr><th scope="row">10月</th><td>63</td><td>+112,912円</td><td>+1,228,588円</td></tr><tr><th scope="row">11月</th><td>105</td><td>+138,235円</td><td>+1,670,226円</td></tr><tr><th scope="row">12月</th><td>114</td><td>+178,882円</td><td>+2,526,521円</td></tr></tbody></table></div></details><h3 class="subhd">執行条件を変えた場合</h3><p class="lead">指定した3.0 pipsを超えたら、すべての注文が拒否されるとは限りません。基準の成行想定では、2,784件のうち589件で新規要求から約定までに有利・不利を含め0.30ドルを超える価格差が生じました。</p><div class="data-scroll" tabindex="0"><table class="details-table"><thead><tr><th scope="col">設定</th><th scope="col">件数</th><th scope="col">純損益</th><th scope="col">PF</th><th scope="col">最大DD</th></tr></thead><tbody><tr><th scope="row">初期設定の固定0.01</th><td>2,784</td><td>+298,398円</td><td>1.387</td><td>1.61%</td></tr><tr><th scope="row">固定0.10・基準</th><td>2,784</td><td>+2,983,974円</td><td>1.387</td><td>9.90%</td></tr><tr><th scope="row">固定0.10・コスト悪化</th><td>2,786</td><td>+2,130,268円</td><td>1.260</td><td>14.94%</td></tr><tr><th scope="row">固定0.10・価格差を厳格に判定</th><td>2,333</td><td>+1,783,609円</td><td>1.291</td><td>10.66%</td></tr></tbody></table></div><p class="note2">コスト悪化は400ミリ秒の遅延と1ロット往復7米ドルの手数料を仮定。厳格条件では100ミリ秒の遅延で、約定時に要求価格から0.30ドルを超えて動いた注文を拒否し、決済は再試行しました。業者固有の部分約定、障害、他社配信の差は未再現です。</p>
+ <p class="note2">旧ページと同じ数量設定を新版で別に計算したところ、2025年1月1日～2026年12月29日の固定0.20ロットは最大DD13.08%、10万円ごとに0.02ロットの複利は31.03%でした。後者は上限の10ロットに達しています。</p></div></section>
+ <section class="wrap block wins"><div><div class="eyebrow">固定0.10ロットの内訳</div><h2 class="hd">勝率54.13%。<br>1回の損益は？</h2>
+ <p>2,784回のうち、1,507勝1,277敗でした。1回あたりの平均はプラス1,071.83円。最も利益の大きかった月を除くと、通期の純損益はプラス2,347,276円です。</p></div>
+ <figure class="bars"><figcaption>勝った取引と負けた取引の平均<span>単利・0.10ロット固定</span></figcaption><div class="bar-row"><div>勝ったとき<strong>+7,095<small>円</small></strong></div><i></i></div><div class="bar-row negative"><div>負けたとき<strong>−6,037<small>円</small></strong></div><i></i></div></figure></section> <section id="join" class="invite">
   <div class="wrap">
    <div class="join-copy"><div class="eyebrow">ご利用方法</div>
    <h2 class="hd">BulletGoldを<br class="mobile">使ってみたい方へ。</h2>
@@ -190,12 +129,7 @@
  <section class="wrap block faq" id="faq">
   <div><div class="eyebrow">ご利用前に</div><h2 class="hd">よくある質問</h2></div>
   <div class="answers">
-   <details><summary>いくらから使えますか？</summary><p>セント口座なら、運用資金<strong>1,000円から</strong>ご利用いただけます。<br>スタンダード口座・プロ口座では、<strong>10万円以上</strong>を推奨しています。</p><p>どちらも単利0.01ロットでの目安です。実際に必要な資金は、口座の取引条件やロット設定によって変わります。</p></details>
-   <details><summary>ロットは自分で変えられますか？</summary><p>はい。配布版の初期設定は単利の0.01ロット固定です。掲載した0.2ロットは、あくまで今回のテスト用です。利益だけでなく、いくらまでの損失なら受け入れられるかも考えて、自由に調整してください。複利を選ぶこともできます。</p></details>
-   <details><summary>どの口座やチャートで使えますか？</summary><p>MT5で自動売買が使える口座をご用意ください。ゴールド（XAUUSDなど）の1分足に設置します。短期売買のため、スプレッドの広さで成績が大きく変わることがあります。1pipを0.10ドルとする場合、目安は2pips（0.20ドル）以下です。</p></details>
-   <details><summary>スマホだけでも稼働できますか？</summary><p>EAを動かすには、PCまたはVPS（仮想専用サーバー）でMT5を起動し、自動売買を許可しておく必要があります。稼働中は通信環境を維持してください。</p></details>
-   <details><summary>デモ口座でも試せますか？</summary><p>はい。メンバー向けの案内に沿って、口座用と月別の認証キーを入力してください。月別キーは更新が必要です。配布版はテスト対象日にも認証期間が適用されるため、掲載した過去の全期間をそのまま再テストすることはできません。</p></details>
-   <details><summary>入会前に聞きたいことがあります。</summary><p><a href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">レオの公式LINE</a>に「BulletGoldについて」と書いて、ご質問をお送りください。すでにメンバーの方も、使い方で迷ったらこちらからご連絡ください。</p></details>
+<details><summary>旧版からそのまま切り替えられますか？</summary><p>旧版の保有と注文を解消してから入れ替えてください。新版は旧版の建玉を引き継ぎません。5ロジックとも1つのファイルに含まれます。</p></details><details><summary>いくらから使えますか？</summary><p>必要な資金は銘柄の契約サイズ、最小数量、レバレッジによって変わります。セント口座でも取引単位は業者ごとに異なります。価格の急変時に発生する損失や余剰証拠金も含めてご確認ください。</p></details><details><summary>配布時のロットは？</summary><p>単利0.01ロット固定です。各ロジックは等倍で、新規注文は初期状態で停止しています。掲載した検証条件をそのまま推奨するものではありません。</p></details><details><summary>5つのロジックを個別に止められますか？</summary><p>それぞれの新規スイッチを個別に切り替えられます。決済専用モードでは新しい注文を止め、保有分を管理します。端末の自動売買許可を切ると決済処理も止まるためご注意ください。</p></details><details><summary>2027年以降のモデルはどうなりますか？</summary><p>3と4には2026年12月までの月別モデルを収録。初期設定では最終月のモデルを継続します。該当月がない場合に3と4の新規を停止する選択も可能です。自動再学習は行いません。</p></details><details><summary>デモ口座や月次キーの扱いは？</summary><p>今回の英語入力版は対象リアル口座用の認証コードだけで認証します。月次キーの入力は不要です。デモ口座やコンテスト口座では新規発注できません。</p></details><details><summary>スマホだけで使えますか？</summary><p>稼働にはPCまたはVPSでデスクトップ版MT5を起動し、通信と自動売買の許可を維持する必要があります。英語版・日本語版の詳細マニュアルに設置方法と設定例を掲載しています。</p></details>   <details><summary>入会前に聞きたいことがあります。</summary><p><a href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">レオの公式LINE</a>に「BulletGoldについて」と書いて、ご質問をお送りください。すでにメンバーの方も、使い方で迷ったらこちらからご連絡ください。</p></details>
   </div>
  </section>
 </main>
@@ -213,12 +147,12 @@
 </div>
 <dialog id="viewer" aria-labelledby="viewer-title">
  <div class="toolbar">
-  <h2 id="viewer-title">MT5のテスト結果</h2>
+  <h2 id="viewer-title">実ティック検証の結果</h2>
   <button type="button" id="scale" aria-label="画像を拡大する"><svg><use href="#zoom"/></svg><span>拡大</span></button>
-  <a id="original" target="_blank" rel="noopener noreferrer" href="fixed.png">原寸で開く<svg><use href="#jump"/></svg></a>
+  <a id="original" target="_blank" rel="noopener noreferrer" href="fixed.png?v=200">原寸で開く<svg><use href="#jump"/></svg></a>
   <button type="button" id="close" aria-label="閉じる" autofocus>×</button>
  </div>
- <div class="lens" tabindex="0"><img id="evidence" alt="MT5のテスト結果"></div>
+ <div class="lens" tabindex="0"><img id="evidence" alt="実ティック検証の結果"></div>
 </dialog>
 </body>
 </html>
